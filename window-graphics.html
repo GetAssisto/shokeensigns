@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Window Graphics — Shokeen Signs | Brampton, Ontario</title>
+<meta name="description" content="Perforated vinyl, frosted film & full-colour storefront window graphics. Turn every window into a marketing tool. Serving Brampton & the GTA."/>
+<link rel="canonical" href="https://www.shokeensigns.ca/window-graphics"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--o:#F4600C;--o2:#FF7A2F;--o-pale:#FFF3ED;--b:#0A2540;--b2:#1A3A5C;--w:#FFFFFF;--woff:#F9F7F4;--gray:#6B7280;--border:rgba(0,0,0,0.08)}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--b);background:var(--w);overflow-x:hidden}
+.accent{color:var(--o)}.italic{font-family:'Playfair Display',serif;font-style:italic}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 5%;background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 2px 20px rgba(0,0,0,0.07)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:1.65rem;letter-spacing:.1em;color:var(--b);text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.nav-logo-hex{width:30px;height:30px;background:var(--o);clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);display:flex;align-items:center;justify-content:center}
+.nav-logo-hex span{font-family:'Bebas Neue',sans-serif;font-size:.75rem;color:#fff;letter-spacing:0}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--b);text-decoration:none;opacity:.45;transition:opacity .2s,color .2s}
+.nav-links a:hover{opacity:1;color:var(--o)}
+.nav-cta{background:var(--o);color:#fff;border:none;padding:.7rem 1.6rem;font-family:'Inter',sans-serif;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border-radius:4px;text-decoration:none;transition:background .2s,transform .2s}
+.nav-cta:hover{background:var(--b);transform:translateY(-1px)}
+@media(max-width:768px){.nav-links{display:none}}
+.svc-hero{min-height:92vh;position:relative;display:flex;align-items:flex-end;padding:0 5% 8vh;overflow:hidden;margin-top:72px}
+.svc-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.svc-hero-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,37,64,.95) 0%,rgba(10,37,64,.45) 50%,rgba(10,37,64,.1) 100%)}
+.svc-hero-content{position:relative;z-index:2;max-width:700px}
+.svc-breadcrumb{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:.4rem 1rem;border-radius:100px;margin-bottom:1.8rem}
+.svc-breadcrumb a{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.5);text-decoration:none;transition:color .2s}
+.svc-breadcrumb a:hover{color:#fff}
+.svc-breadcrumb span{color:rgba(255,255,255,.25);font-size:.7rem}
+.svc-hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(3.5rem,9vw,8.5rem);line-height:.88;color:#fff;margin-bottom:1.5rem}
+.svc-hero-title em{font-family:'Playfair Display',serif;font-style:italic;color:var(--o)}
+.svc-hero-sub{font-size:.9rem;line-height:1.9;color:rgba(255,255,255,.55);max-width:520px;margin-bottom:2.5rem;border-left:3px solid var(--o);padding-left:1.2rem}
+.svc-hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--o);color:#fff;padding:1rem 2.2rem;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:4px;display:inline-block;transition:background .2s,transform .2s,box-shadow .2s}
+.btn-primary:hover{background:var(--o2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(244,96,12,.35)}
+.btn-outline{color:rgba(255,255,255,.6);text-decoration:none;font-size:.78rem;font-weight:500;display:inline-flex;align-items:center;gap:.5rem;padding:1rem 1.5rem;border:1px solid rgba(255,255,255,.18);border-radius:4px;transition:color .2s,border-color .2s}
+.btn-outline:hover{color:#fff;border-color:rgba(255,255,255,.45)}
+.sec{padding:7rem 5%}
+.sec-alt{background:var(--woff)}
+.sec-label{display:flex;align-items:center;gap:1rem;margin-bottom:1.4rem}
+.sec-label::before{content:'';width:30px;height:2px;background:var(--o);flex-shrink:0}
+.sec-label span{font-size:.68rem;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--o)}
+.sec-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.5rem,5vw,4.5rem);line-height:.95;color:var(--b);margin-bottom:1.5rem}
+.sec-p{font-size:.85rem;line-height:2.1;color:var(--gray);max-width:560px}
+.overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;margin-top:2rem}
+.overview-img{width:100%;height:480px;object-fit:cover;border-radius:10px;display:block}
+.overview-tag{display:inline-block;background:var(--o-pale);border:1px solid rgba(244,96,12,.25);color:var(--o);font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:.3rem .85rem;border-radius:3px;margin-bottom:1.5rem}
+.quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
+.qf-item{padding:1.2rem;background:var(--woff);border-radius:8px;border:1px solid var(--border)}
+.qf-num{font-family:'Bebas Neue',sans-serif;font-size:2.2rem;color:var(--o);line-height:1}
+.qf-lbl{font-size:.65rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);margin-top:.2rem}
+@media(max-width:768px){.overview-grid{grid-template-columns:1fr}.overview-img{height:280px}}
+
+/* PRODUCT TYPES - 3 column cards with image top */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:3.5rem}
+.prod-card{border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s}
+.prod-card:hover{border-color:rgba(244,96,12,.3);box-shadow:0 12px 32px rgba(0,0,0,0.07);transform:translateY(-4px)}
+.prod-img{width:100%;height:200px;object-fit:cover;display:block}
+.prod-body{padding:1.8rem}
+.prod-icon{font-size:1.4rem;margin-bottom:.8rem}
+.prod-title{font-family:'Bebas Neue',sans-serif;font-size:1.4rem;letter-spacing:.04em;color:var(--b);margin-bottom:.6rem}
+.prod-desc{font-size:.76rem;line-height:1.9;color:var(--gray)}
+.prod-features{list-style:none;margin-top:1rem;display:flex;flex-direction:column;gap:.4rem}
+.prod-features li{font-size:.72rem;color:var(--gray);display:flex;align-items:center;gap:.5rem}
+.prod-features li::before{content:'';width:5px;height:5px;background:var(--o);border-radius:50%;flex-shrink:0}
+@media(max-width:768px){.prod-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.prod-grid{grid-template-columns:1fr}}
+
+/* APPLICATIONS */
+.apps-split{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;margin-top:3rem}
+.apps-list{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem}
+.app-item{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.4rem;border:1px solid var(--border);border-radius:8px;transition:border-color .2s,background .2s}
+.app-item:hover{border-color:rgba(244,96,12,.3);background:var(--o-pale)}
+.app-item-icon{font-size:1.1rem;flex-shrink:0}
+.app-item-title{font-weight:600;font-size:.85rem;color:var(--b)}
+.app-item-desc{font-size:.72rem;color:var(--gray);margin-top:.15rem}
+.apps-img{width:100%;height:500px;object-fit:cover;border-radius:10px;display:block}
+@media(max-width:768px){.apps-split{grid-template-columns:1fr}.apps-img{height:260px}}
+
+.features-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3.5rem}
+.feat-card{padding:2rem 1.5rem;border:1px solid var(--border);border-radius:10px;transition:border-color .3s,transform .3s,box-shadow .3s}
+.feat-card:hover{border-color:rgba(244,96,12,.3);transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.07)}
+.feat-icon{width:48px;height:48px;background:var(--o-pale);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;margin-bottom:1.2rem}
+.feat-title{font-weight:600;font-size:.9rem;color:var(--b);margin-bottom:.5rem}
+.feat-desc{font-size:.75rem;line-height:1.85;color:var(--gray)}
+@media(max-width:900px){.features-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.features-grid{grid-template-columns:1fr}}
+
+.gallery-mosaic{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:280px 280px;gap:10px;margin-top:3.5rem}
+.gm-item{border-radius:8px;overflow:hidden;position:relative}
+.gm-item:first-child{grid-row:span 2}
+.gm-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.gm-item:hover img{transform:scale(1.05)}
+.gm-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,37,64,.8) 0%,transparent 55%);opacity:0;transition:opacity .4s}
+.gm-item:hover .gm-overlay{opacity:1}
+.gm-label{position:absolute;bottom:0;left:0;right:0;padding:1.2rem;opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}
+.gm-item:hover .gm-label{opacity:1;transform:none}
+.gm-label p{font-family:'Bebas Neue',sans-serif;font-size:1.1rem;letter-spacing:.05em;color:#fff}
+@media(max-width:640px){.gallery-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto}.gm-item:first-child{grid-row:span 1}.gm-item img{min-height:180px}}
+
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:3.5rem;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.proc-step{padding:2.5rem 2rem;border-right:1px solid var(--border);position:relative;transition:background .3s}
+.proc-step:last-child{border-right:none}
+.proc-step:hover{background:var(--o-pale)}
+.proc-num{font-family:'Bebas Neue',sans-serif;font-size:3rem;color:rgba(10,37,64,.08);line-height:1;margin-bottom:.8rem;transition:color .3s}
+.proc-step:hover .proc-num{color:var(--o)}
+.proc-title{font-family:'Bebas Neue',sans-serif;font-size:1.3rem;letter-spacing:.04em;color:var(--b);margin-bottom:.5rem}
+.proc-desc{font-size:.72rem;line-height:1.85;color:var(--gray)}
+@media(max-width:768px){.process-steps{grid-template-columns:1fr 1fr}.proc-step{border-right:none;border-bottom:1px solid var(--border)}}
+@media(max-width:480px){.process-steps{grid-template-columns:1fr}}
+
+.faq-list{display:flex;flex-direction:column;gap:1rem;margin-top:3rem;max-width:780px}
+.faq-item{border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.faq-q{font-weight:600;font-size:.88rem;color:var(--b);padding:1.4rem 1.6rem;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:color .2s}
+.faq-q:hover{color:var(--o)}
+.faq-q::after{content:'＋';font-size:1.1rem;color:var(--o);flex-shrink:0}
+.faq-a{font-size:.78rem;line-height:1.95;color:var(--gray);padding:0 1.6rem 1.4rem;display:none}
+#cta{padding:7rem 5%;background:var(--b);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;top:-25%;right:-8%;width:600px;height:600px;background:radial-gradient(circle,rgba(244,96,12,.11) 0%,transparent 60%);pointer-events:none}
+.cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;position:relative;z-index:1}
+.cta-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(3rem,6vw,5.5rem);line-height:.92;color:#fff;margin-bottom:1.4rem}
+.cta-sub{font-size:.83rem;line-height:2;color:rgba(255,255,255,.42);max-width:380px}
+.cta-right{display:flex;flex-direction:column;gap:1.8rem}
+.btn-cta{background:var(--o);color:#fff;padding:1.1rem 2.4rem;font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border-radius:4px;display:inline-block;width:fit-content;transition:background .2s,transform .2s,box-shadow .2s}
+.btn-cta:hover{background:var(--o2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(244,96,12,.35)}
+.cta-contacts{display:flex;flex-direction:column;gap:.9rem}
+.cta-contact{display:flex;align-items:center;gap:1rem;padding:1.1rem 1.4rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:8px;text-decoration:none;transition:background .2s,border-color .2s}
+.cta-contact:hover{background:rgba(244,96,12,.08);border-color:rgba(244,96,12,.3)}
+.cta-c-icon{width:36px;height:36px;background:var(--o);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.9rem;color:#fff;font-weight:700}
+.cta-c-lbl{font-size:.58rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.3);margin-bottom:.2rem}
+.cta-c-val{font-family:'Bebas Neue',sans-serif;font-size:1.05rem;letter-spacing:.06em;color:#fff}
+@media(max-width:768px){.cta-grid{grid-template-columns:1fr;gap:3rem}}
+footer{background:#04111F;padding:2.8rem 5%;display:grid;grid-template-columns:1fr 1fr 1fr;gap:2rem;align-items:center;border-top:1px solid rgba(255,255,255,.05)}
+.ft-logo{font-family:'Bebas Neue',sans-serif;font-size:1.55rem;letter-spacing:.1em;color:#fff;display:flex;align-items:center;gap:.5rem;text-decoration:none}
+.ft-dot{width:9px;height:9px;background:var(--o);border-radius:50%}
+.ft-sub{font-size:.58rem;letter-spacing:.1em;color:rgba(255,255,255,.18);margin-top:.35rem}
+.ft-nav{display:flex;gap:2rem;justify-content:center;list-style:none;flex-wrap:wrap}
+.ft-nav a{font-size:.65rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.22);text-decoration:none;transition:color .2s}
+.ft-nav a:hover{color:var(--o)}
+.ft-copy{font-size:.58rem;color:rgba(255,255,255,.18);text-align:right;line-height:2}
+@media(max-width:768px){footer{grid-template-columns:1fr;text-align:center}.ft-copy{text-align:center}.ft-nav{justify-content:center}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal-l{opacity:0;transform:translateX(-26px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.reveal-l.in{opacity:1;transform:none}
+.reveal-r{opacity:0;transform:translateX(26px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.reveal-r.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-hex"><span>SS</span></div>
+    Shokeen Signs
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="#types">Product Types</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#cta">Contact</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Get Quote</a>
+</nav>
+
+<!-- HERO -->
+<section class="svc-hero">
+  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=85" alt="Storefront window graphics" class="svc-hero-img"/>
+  <div class="svc-hero-overlay"></div>
+  <div class="svc-hero-content">
+    <div class="svc-breadcrumb">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <a href="index.html#services">Services</a>
+      <span>/</span>
+      <a href="#" style="color:rgba(255,255,255,.8)">Window Graphics</a>
+    </div>
+    <h1 class="svc-hero-title">Turn Every<br/>Window Into A<br/><em>Billboard</em></h1>
+    <p class="svc-hero-sub">Perforated vinyl, frosted film & full-colour storefront graphics that command attention, attract customers, and make your brand impossible to miss.</p>
+    <div class="svc-hero-actions">
+      <a href="#cta" class="btn-primary">Get a Quote</a>
+      <a href="#overview" class="btn-outline">Learn More ↓</a>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="sec" id="overview">
+  <div class="overview-grid">
+    <div class="reveal-l">
+      <span class="overview-tag">Storefront</span>
+      <div class="sec-label"><span>Window Graphics</span></div>
+      <h2 class="sec-h">Your Windows Are<br/>Already <span class="accent italic">Working For You</span> — Are They Working Hard Enough?</h2>
+      <p class="sec-p">Storefront windows are some of the most valuable advertising real estate you own — and most businesses leave them blank. Shokeen Signs designs and installs window graphics that turn every pane of glass into a powerful brand touchpoint: attracting foot traffic, communicating your message, and transforming the look of your space from the inside and out.</p>
+      <p class="sec-p" style="margin-top:1rem">Whether you want a bold full-colour graphic, an elegant frosted privacy film, or a one-way vision perforated vinyl that lets you see out while displaying your brand on the outside — we have the right solution for every window.</p>
+      <div class="quick-facts">
+        <div class="qf-item">
+          <div class="qf-num">5+</div>
+          <div class="qf-lbl">Product Types Available</div>
+        </div>
+        <div class="qf-item">
+          <div class="qf-num">Any</div>
+          <div class="qf-lbl">Window Size or Shape</div>
+        </div>
+        <div class="qf-item">
+          <div class="qf-num">1-Day</div>
+          <div class="qf-lbl">Typical Installation</div>
+        </div>
+        <div class="qf-item">
+          <div class="qf-num">GTA</div>
+          <div class="qf-lbl">Wide Service Area</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&h=700&q=85" alt="Retail storefront with window graphics" class="overview-img"/>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT TYPES -->
+<section class="sec sec-alt" id="types">
+  <div class="sec-label reveal"><span>Product Types</span></div>
+  <h2 class="sec-h reveal">The Right Film<br/>For Every <span class="accent italic">Window</span></h2>
+  <p class="sec-p reveal">From full-colour branding to subtle privacy — we offer five distinct window graphic solutions to meet any need or aesthetic.</p>
+  <div class="prod-grid reveal">
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&h=280&q=80" alt="Full Colour Window Graphics"/>
+      <div class="prod-body">
+        <div class="prod-icon">🎨</div>
+        <div class="prod-title">Full Colour Window Graphics</div>
+        <div class="prod-desc">Large-format, photo-quality printed graphics applied directly to glass. Perfect for logos, promotional messaging, seasonal campaigns, and full window murals.</div>
+        <ul class="prod-features">
+          <li>Any image, colour, or design</li>
+          <li>Full or partial window coverage</li>
+          <li>Interior or exterior application</li>
+        </ul>
+      </div>
+    </div>
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&h=280&q=80" alt="Perforated One-Way Vision"/>
+      <div class="prod-body">
+        <div class="prod-icon">👁</div>
+        <div class="prod-title">Perforated One-Way Vision</div>
+        <div class="prod-desc">See-through perforated vinyl that displays vibrant graphics on the outside while maintaining natural visibility from the inside. Ideal for storefronts and vehicles.</div>
+        <ul class="prod-features">
+          <li>50/50 or 60/40 perforation options</li>
+          <li>Clear view from inside</li>
+          <li>UV-blocking properties</li>
+        </ul>
+      </div>
+    </div>
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?auto=format&fit=crop&w=600&h=280&q=80" alt="Frosted & Etched Film"/>
+      <div class="prod-body">
+        <div class="prod-icon">❄</div>
+        <div class="prod-title">Frosted & Etched Film</div>
+        <div class="prod-desc">Elegant frosted or etched-effect vinyl for office partitions, meeting rooms, and retail spaces. Provides privacy while maintaining light flow and a premium appearance.</div>
+        <ul class="prod-features">
+          <li>Multiple opacity levels</li>
+          <li>Custom patterns or logo cutouts</li>
+          <li>Office, medical, retail applications</li>
+        </ul>
+      </div>
+    </div>
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1519671282429-b44660ead0a7?auto=format&fit=crop&w=600&h=280&q=80" alt="Privacy & Solar Film"/>
+      <div class="prod-body">
+        <div class="prod-icon">🔒</div>
+        <div class="prod-title">Privacy & Solar Film</div>
+        <div class="prod-desc">Non-printed films that provide privacy, reduce solar glare, and block UV rays. Keeps interiors cooler in summer and is ideal for offices and medical spaces.</div>
+        <ul class="prod-features">
+          <li>Reduces heat & UV transmission</li>
+          <li>One-way mirror options available</li>
+          <li>Clear, tinted, or reflective finishes</li>
+        </ul>
+      </div>
+    </div>
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&h=280&q=80" alt="Seasonal & Promotional Graphics"/>
+      <div class="prod-body">
+        <div class="prod-icon">📅</div>
+        <div class="prod-title">Seasonal & Promotional</div>
+        <div class="prod-desc">Short-run window graphics for sales events, seasonal promotions, grand openings, and special announcements. Fast production, quick install, easy removal.</div>
+        <ul class="prod-features">
+          <li>Fast 24–48hr turnaround available</li>
+          <li>Static cling or low-tack options</li>
+          <li>Reusable designs available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="prod-card">
+      <img src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=600&h=280&q=80" alt="Cut Vinyl Lettering"/>
+      <div class="prod-body">
+        <div class="prod-icon">✂</div>
+        <div class="prod-title">Cut Vinyl Lettering</div>
+        <div class="prod-desc">Precision-cut vinyl text and logos applied directly to glass. Clean, professional, and budget-friendly. Popular for business names, hours, and phone numbers.</div>
+        <ul class="prod-features">
+          <li>Any font or custom lettering</li>
+          <li>30+ colour options</li>
+          <li>Most affordable window solution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLICATIONS -->
+<section class="sec">
+  <div class="apps-split">
+    <div class="reveal-l">
+      <div class="sec-label"><span>Who We Serve</span></div>
+      <h2 class="sec-h">Every Business<br/>With a <span class="accent italic">Window</span></h2>
+      <p class="sec-p">If your space has glass — we can brand it. Here are the most common applications we handle across Brampton and the GTA.</p>
+      <div class="apps-list">
+        <div class="app-item">
+          <div class="app-item-icon">🛍</div>
+          <div>
+            <div class="app-item-title">Retail Storefronts</div>
+            <div class="app-item-desc">Attract passersby, promote sales, and showcase your brand identity.</div>
+          </div>
+        </div>
+        <div class="app-item">
+          <div class="app-item-icon">🏢</div>
+          <div>
+            <div class="app-item-title">Office & Corporate Spaces</div>
+            <div class="app-item-desc">Branded glass partitions, conference room privacy film, and reception graphics.</div>
+          </div>
+        </div>
+        <div class="app-item">
+          <div class="app-item-icon">🍕</div>
+          <div>
+            <div class="app-item-title">Restaurants & Cafes</div>
+            <div class="app-item-desc">Menu displays, ambiance-setting graphics, and promotional window art.</div>
+          </div>
+        </div>
+        <div class="app-item">
+          <div class="app-item-icon">🏥</div>
+          <div>
+            <div class="app-item-title">Medical & Dental Offices</div>
+            <div class="app-item-desc">Privacy frosted film for waiting areas, exam rooms, and reception partitions.</div>
+          </div>
+        </div>
+        <div class="app-item">
+          <div class="app-item-icon">🏪</div>
+          <div>
+            <div class="app-item-title">Gyms & Fitness Studios</div>
+            <div class="app-item-desc">Motivational graphics, privacy film for changing areas, and brand displays.</div>
+          </div>
+        </div>
+        <div class="app-item">
+          <div class="app-item-icon">🏗</div>
+          <div>
+            <div class="app-item-title">Construction Site Hoardings</div>
+            <div class="app-item-desc">Large-format site hoardings and boarding graphics that turn construction into a brand opportunity.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <img src="https://images.unsplash.com/photo-1519671282429-b44660ead0a7?auto=format&fit=crop&w=800&h=800&q=85" alt="Window graphic installation" class="apps-img"/>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="sec sec-alt">
+  <div class="sec-label reveal"><span>The Shokeen Difference</span></div>
+  <h2 class="sec-h reveal">Glass Work That<br/><span class="accent italic">Delivers Results</span></h2>
+  <div class="features-grid reveal">
+    <div class="feat-card">
+      <div class="feat-icon">🌤</div>
+      <div class="feat-title">UV & Fade Resistant</div>
+      <div class="feat-desc">Our window films use UV-stable inks and materials that resist fading from direct sunlight — keeping your graphics looking fresh for years.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📐</div>
+      <div class="feat-title">Precision Cut & Fitted</div>
+      <div class="feat-desc">Measured and cut to your exact window dimensions, with clean edges and perfect alignment — no overlaps, no gaps, no bubbles.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">✅</div>
+      <div class="feat-title">Clean Removal</div>
+      <div class="feat-desc">Our films remove cleanly without leaving residue or damage on the glass — making redesigns and seasonal updates completely stress-free.</div>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">⚡</div>
+      <div class="feat-title">Quick Installation</div>
+      <div class="feat-desc">Most window graphic installations are completed in a single day with minimal disruption to your business operations or customers.</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec" id="gallery">
+  <div class="sec-label reveal"><span>Window Graphics Portfolio</span></div>
+  <h2 class="sec-h reveal">Glass That<br/><span class="accent italic">Speaks</span></h2>
+  <div class="gallery-mosaic reveal">
+    <div class="gm-item">
+      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&h=800&q=80" alt="Large format window wrap"/>
+      <div class="gm-overlay"></div>
+      <div class="gm-label"><p>Full Storefront Graphic</p></div>
+    </div>
+    <div class="gm-item">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&h=380&q=80" alt="Retail window graphic"/>
+      <div class="gm-overlay"></div>
+      <div class="gm-label"><p>Retail Promotional Graphics</p></div>
+    </div>
+    <div class="gm-item">
+      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=600&h=380&q=80" alt="Office frosted film"/>
+      <div class="gm-overlay"></div>
+      <div class="gm-label"><p>Corporate Frosted Film</p></div>
+    </div>
+    <div class="gm-item">
+      <img src="https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?auto=format&fit=crop&w=600&h=380&q=80" alt="Modern storefront"/>
+      <div class="gm-overlay"></div>
+      <div class="gm-label"><p>One-Way Vision Vinyl</p></div>
+    </div>
+    <div class="gm-item">
+      <img src="https://images.unsplash.com/photo-1519671282429-b44660ead0a7?auto=format&fit=crop&w=600&h=380&q=80" alt="Window cut vinyl lettering"/>
+      <div class="gm-overlay"></div>
+      <div class="gm-label"><p>Cut Vinyl Lettering</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec sec-alt" id="process">
+  <div class="sec-label reveal"><span>Our Process</span></div>
+  <h2 class="sec-h reveal">From Blank Glass<br/>To Brand <span class="accent italic">Statement</span></h2>
+  <p class="sec-p reveal">Our window graphic process is designed to be fast and minimally disruptive — most installations are completed in a single business day.</p>
+  <div class="process-steps reveal">
+    <div class="proc-step">
+      <div class="proc-num">01</div>
+      <div class="proc-title">Site Survey & Quote</div>
+      <div class="proc-desc">We measure your windows precisely, discuss product options, and provide a detailed quote. We'll recommend the best film type for your specific goals and environment.</div>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">02</div>
+      <div class="proc-title">Design & Proof</div>
+      <div class="proc-desc">We design your graphics at the exact window dimensions and provide a digital mockup overlaid on a photo of your actual storefront for approval before printing.</div>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">03</div>
+      <div class="proc-title">Print & Prepare</div>
+      <div class="proc-desc">Printed on the selected vinyl film at full resolution, precision-cut to exact measurements, and laminated if required for durability.</div>
+    </div>
+    <div class="proc-step">
+      <div class="proc-num">04</div>
+      <div class="proc-title">Install & Clean Up</div>
+      <div class="proc-desc">Our installer cleans the glass thoroughly, applies the film bubble-free and edge-sealed, and leaves your space completely tidy — ready for customers immediately.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec">
+  <div class="sec-label reveal"><span>Common Questions</span></div>
+  <h2 class="sec-h reveal">Window Graphics <span class="accent italic">FAQs</span></h2>
+  <div class="faq-list reveal">
+    <div class="faq-item">
+      <div class="faq-q">How long do window graphics last outdoors?</div>
+      <div class="faq-a">Exterior window graphics using UV-stable cast vinyl typically last 3–5 years. Interior-applied graphics (viewed from outside through the glass) last even longer since the glass itself provides UV protection. Frosted and privacy films last 5+ years with normal use.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can I still see out of my window with one-way vision vinyl?</div>
+      <div class="faq-a">Yes. Perforated one-way vision vinyl has thousands of tiny holes that allow you to see through from the inside while displaying your graphic on the outside. In bright daylight conditions the inside visibility is excellent. At night when interior lighting is brighter than the outside, visibility is reduced.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Will window vinyl damage the glass when removed?</div>
+      <div class="faq-a">No. Our window films use low-tack or standard pressure-sensitive adhesives designed for glass. They remove cleanly without leaving residue. In cases where some adhesive remains, it cleans off easily with standard glass cleaners.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can you install window graphics on existing business hours?</div>
+      <div class="faq-a">Absolutely. Most of our window graphic installations can be scheduled around your business hours to minimize disruption. A typical storefront installation takes 2–4 hours. We can also work early mornings, evenings, or weekends if needed.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="cta-grid">
+    <div class="reveal-l">
+      <h2 class="cta-h">Make Your<br/>Windows Work<br/><span class="accent">Harder.</span></h2>
+      <p class="cta-sub">Get a free, no-obligation quote for your window graphics project. We'll visit your site and recommend the perfect solution.</p>
+    </div>
+    <div class="cta-right reveal">
+      <a href="mailto:info@shokeensigns.ca" class="btn-cta">Get a Free Quote</a>
+      <div class="cta-contacts">
+        <a href="tel:+16471234567" class="cta-contact">
+          <div class="cta-c-icon">&#9990;</div>
+          <div><div class="cta-c-lbl">Call Us</div><div class="cta-c-val">+1 (647) 123-4567</div></div>
+        </a>
+        <a href="mailto:info@shokeensigns.ca" class="cta-contact">
+          <div class="cta-c-icon">@</div>
+          <div><div class="cta-c-lbl">Email Us</div><div class="cta-c-val">info@shokeensigns.ca</div></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <a href="index.html" class="ft-logo"><span class="ft-dot"></span>Shokeen Signs</a>
+    <div class="ft-sub">Brampton, Ontario — Serving the GTA</div>
+  </div>
+  <ul class="ft-nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="floor-wraps.html">Floor Wraps</a></li>
+    <li><a href="truck-trailer-decals.html">Truck Decals</a></li>
+    <li><a href="vehicle-wraps.html">Vehicle Wraps</a></li>
+    <li><a href="window-graphics.html">Window Graphics</a></li>
+  </ul>
+  <div class="ft-copy">&copy; 2026 Shokeen Signs<br/>www.shokeensigns.ca</div>
+</footer>
+
+<script>
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 20));
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal, .reveal-l, .reveal-r').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
